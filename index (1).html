@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forge Motors & Repair</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff}
+
+/* HEADER */
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px 8%;
+background:#000;
+border-bottom:2px solid cyan;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+.logo img{
+width:55px;
+height:55px;
+}
+.logo h1{
+font-family:'Orbitron',sans-serif;
+color:cyan;
+font-size:22px;
+}
+nav a{
+color:white;
+margin:0 12px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+nav a:hover{color:cyan}
+
+/* HERO SECTION */
+.hero{
+height:80vh;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+.hero-box{
+background:rgba(0,0,0,0.7);
+padding:35px;
+border-left:5px solid cyan;
+max-width:520px;
+}
+.hero h2{
+font-size:36px;
+color:cyan;
+margin-bottom:10px;
+}
+.hero p{
+font-size:16px;
+margin-bottom:20px;
+color:#ddd;
+}
+.hero button{
+padding:12px 25px;
+border:none;
+background:cyan;
+color:#000;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+.hero button:hover{background:#fff}
+
+/* SECTIONS */
+section{
+padding:60px 8%;
+}
+.title{
+font-size:28px;
+color:cyan;
+margin-bottom:25px;
+font-family:'Orbitron',sans-serif;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.service-box{
+background:#111;
+padding:25px;
+border:1px solid cyan;
+transition:.3s;
+}
+.service-box:hover{
+transform:translateY(-5px);
+background:#151515;
+}
+.service-box h3{
+color:cyan;
+margin-bottom:10px;
+}
+
+/* SLIDESHOW */
+.slideshow{
+max-width:900px;
+margin:auto;
+position:relative;
+border:2px solid cyan;
+}
+.slide{
+display:none;
+}
+.slide img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+.fade{
+animation:fade 1s;
+}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+
+/* PRICES */
+.prices{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.price-box{
+background:#111;
+padding:20px;
+border:1px solid cyan;
+}
+.price-box h3{color:cyan}
+.price-box p{margin:8px 0}
+
+/* REVIEWS */
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.review{
+background:#111;
+padding:20px;
+border-left:4px solid cyan;
+}
+
+/* BOOKING FORM */
+form{
+max-width:500px;
+margin:auto;
+background:#111;
+padding:25px;
+border:1px solid cyan;
+}
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+outline:none;
+background:#000;
+color:#fff;
+border:1px solid cyan;
+}
+button.submit{
+width:100%;
+padding:12px;
+background:cyan;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:#000;
+padding:30px 8%;
+border-top:2px solid cyan;
+text-align:center;
+color:#aaa;
+}
+footer span{color:cyan}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" alt="Forge Motors Logo">
+<h1>Forge Motors & Repair</h1>
+</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#prices">Prices</a>
+<a href="#reviews">Reviews</a>
+<a href="#booking">Book</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-box">
+<h2>Power. Precision. Performance.</h2>
+<p>We Fix What Others Can’t. Professional auto repair with elite technology and expert mechanics.</p>
+<button onclick="document.getElementById('booking').scrollIntoView()">Book Now</button>
+</div>
+</div>
+
+<section id="services">
+<h2 class="title">Our Services</h2>
+<div class="services">
+<div class="service-box"><h3>Engine Repair</h3><p>Full diagnostics and rebuild services.</p></div>
+<div class="service-box"><h3>Transmission</h3><p>Automatic & manual transmission repair.</p></div>
+<div class="service-box"><h3>Brake Systems</h3><p>Complete brake inspection & replacement.</p></div>
+<div class="service-box"><h3>Custom Builds</h3><p>Performance upgrades & tuning.</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="title">Car Gallery</h2>
+<div class="slideshow">
+<div class="slide fade"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=1600&q=80"></div>
+<div class="slide fade"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1600&q=80"></div>
+<div class="slide fade"><img src="https://images.unsplash.com/photo-1511910849309-0dffb8cbbf47?auto=format&fit=crop&w=1600&q=80"></div>
+</div>
+</section>
+
+<section id="prices">
+<h2 class="title">Prices</h2>
+<div class="prices">
+<div class="price-box"><h3>Oil Change</h3><p>$40 - $80</p></div>
+<div class="price-box"><h3>Brake Repair</h3><p>$120 - $400</p></div>
+<div class="price-box"><h3>Engine Diagnostics</h3><p>$90</p></div>
+<div class="price-box"><h3>Full Engine Repair</h3><p>$800+</p></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="title">Customer Reviews</h2>
+<div class="reviews">
+<div class="review">⭐️⭐️⭐️⭐️⭐️ “Best mechanic shop in town!” — Alex</div>
+<div class="review">⭐️⭐️⭐️⭐️⭐️ “Fast, honest, and professional.” — Jordan</div>
+<div class="review">⭐️⭐️⭐️⭐️⭐️ “My car runs like new again.” — Taylor</div>
+</div>
+</section>
+
+<section id="booking">
+<h2 class="title">Book an Appointment</h2>
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="text" placeholder="Car Model" required>
+<textarea placeholder="Describe the issue"></textarea>
+<button class="submit" type="submit">Submit Booking</button>
+</form>
+</section>
+
+<footer>
+<p>📍 123 Forge Street, Barnwell, SC</p>
+<p>📞 (803) 555-0199 | ✉️ forgemotors@gmail.com</p>
+<p><span>Forge Motors & Repair</span> — Power, Precision, Performance</p>
+</footer>
+
+<script>
+let index=0;
+function showSlides(){
+let slides=document.getElementsByClassName("slide");
+for(let i=0;i<slides.length;i++){slides[i].style.display="none";}
+index++;
+if(index>slides.length){index=1}
+slides[index-1].style.display="block";
+setTimeout(showSlides,3000);
+}
+showSlides();
+</script>
+
+</body>
+</html>
